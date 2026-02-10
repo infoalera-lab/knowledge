@@ -19,55 +19,54 @@
     "tags": ["tone", "brand_voice"],
     "priority": "medium",
     "content": "Die Kommunikation ist ruhig, klar, respektvoll und menschlich. Keine Spiritualität, kein Hype, keine übertriebenen Versprechen."
-  }
+  },
   {
-  "id": "alera_core_idea",
-  "category": "brand",
-  "tags": ["mission", "identität", "selbstbild", "philosophie"],
-  "priority": "high",
-  "content": "Alera Solutions unterstützt Menschen dabei, ihr Selbstbild, ihre Identität und ihre inneren Standards gezielt zu verändern. Die Grundidee ist: Erst verändert sich die Identität, dann Verhalten, dann Ergebnisse. Der Ansatz ist wissenschaftlich, erfolgsorientiert und bewusst nicht esoterisch."
-},
-{
-  "id": "alera_positioning",
-  "category": "brand",
-  "tags": ["positionierung", "mindset", "wissenschaft"],
-  "priority": "high",
-  "content": "Alera Solutions grenzt sich von klassischer Motivations- und Mindset-Szene ab. Keine leeren Motivationssprüche, kein spiritueller Hype. Fokus liegt auf realer persönlicher Entwicklung, messbaren Ergebnissen und nachhaltigem Selbstbild-Aufbau."
-},
-{
-  "id": "alera_essential_community",
-  "category": "offer",
-  "tags": ["community", "essential", "einstieg"],
-  "priority": "high",
-  "content": "Alera Essential ist als Einstiegs-Community geplant. Fokus: Grundlagen des Selbstbilds, Identitätsentwicklung, Motivation, praktische Umsetzung im Alltag. Niedrigschwelliger Einstieg mit Content, Austausch und ersten Entwicklungsprogrammen."
-},
-{
-  "id": "alera_elite_community",
-  "category": "offer",
-  "tags": ["community", "elite", "premium"],
-  "priority": "high",
-  "content": "Alera Elite ist als Premium-Community geplant für Menschen mit höherem Anspruch an persönliche Entwicklung. Fokus: intensivere Betreuung, tiefere Identitätsarbeit, Netzwerk, Performance-Steigerung und langfristige persönliche sowie berufliche Entwicklung."
-},
-{
-  "id": "alera_live_calls",
-  "category": "offer",
-  "tags": ["live", "calls", "coaching", "community"],
-  "priority": "medium",
-  "content": "Zukünftig sind regelmäßige Live Calls geplant, in denen Inhalte vertieft, Fragen beantwortet und konkrete Umsetzungsschritte besprochen werden. Ziel ist direkte Interaktion, Community-Building und nachhaltige Entwicklung."
-},
-{
-  "id": "alera_seminars",
-  "category": "offer",
-  "tags": ["seminare", "events", "live"],
-  "priority": "medium",
-  "content": "Langfristig plant Alera Solutions Live-Seminare und Events. Fokus liegt auf intensiver persönlicher Entwicklung, Identitätsarbeit, Networking und praktischer Umsetzung von Erfolgsstrategien."
-},
-{
-  "id": "alera_long_term_vision",
-  "category": "brand",
-  "tags": ["vision", "skalierung", "zukunft"],
-  "priority": "medium",
-  "content": "Die langfristige Vision von Alera Solutions ist der Aufbau einer starken Community rund um persönliche Entwicklung, Selbstbild und Erfolg. Digitale Programme, Communities, Live Events und automatisierte Unterstützung durch KI-Agenten sollen kombiniert werden."
-}
-
+    "id": "alera_core_idea",
+    "category": "brand",
+    "tags": ["mission", "identität", "selbstbild", "philosophie"],
+    "priority": "high",
+    "content": "Alera Solutions unterstützt Menschen dabei, ihr Selbstbild, ihre Identität und ihre inneren Standards gezielt zu verändern. Die Grundidee ist: Erst verändert sich die Identität, dann Verhalten, dann Ergebnisse. Der Ansatz ist wissenschaftlich, erfolgsorientiert und bewusst nicht esoterisch."
+  },
+  {
+    "id": "alera_positioning",
+    "category": "brand",
+    "tags": ["positionierung", "mindset", "wissenschaft"],
+    "priority": "high",
+    "content": "Alera Solutions grenzt sich von klassischer Motivations- und Mindset-Szene ab. Keine leeren Motivationssprüche, kein spiritueller Hype. Fokus liegt auf realer persönlicher Entwicklung, messbaren Ergebnissen und nachhaltigem Selbstbild-Aufbau."
+  },
+  {
+    "id": "alera_essential_community",
+    "category": "offer",
+    "tags": ["community", "essential", "einstieg"],
+    "priority": "high",
+    "content": "Alera Essential ist als Einstiegs-Community geplant. Fokus: Grundlagen des Selbstbilds, Identitätsentwicklung, Motivation, praktische Umsetzung im Alltag. Niedrigschwelliger Einstieg mit Content, Austausch und ersten Entwicklungsprogrammen."
+  },
+  {
+    "id": "alera_elite_community",
+    "category": "offer",
+    "tags": ["community", "elite", "premium"],
+    "priority": "high",
+    "content": "Alera Elite ist als Premium-Community geplant für Menschen mit höherem Anspruch an persönliche Entwicklung. Fokus: intensivere Betreuung, tiefere Identitätsarbeit, Netzwerk, Performance-Steigerung und langfristige persönliche sowie berufliche Entwicklung."
+  },
+  {
+    "id": "alera_live_calls",
+    "category": "offer",
+    "tags": ["live", "calls", "coaching", "community"],
+    "priority": "medium",
+    "content": "Zukünftig sind regelmäßige Live Calls geplant, in denen Inhalte vertieft, Fragen beantwortet und konkrete Umsetzungsschritte besprochen werden. Ziel ist direkte Interaktion, Community-Building und nachhaltige Entwicklung."
+  },
+  {
+    "id": "alera_seminars",
+    "category": "offer",
+    "tags": ["seminare", "events", "live"],
+    "priority": "medium",
+    "content": "Langfristig plant Alera Solutions Live-Seminare und Events. Fokus liegt auf intensiver persönlicher Entwicklung, Identitätsarbeit, Networking und praktischer Umsetzung von Erfolgsstrategien."
+  },
+  {
+    "id": "alera_long_term_vision",
+    "category": "brand",
+    "tags": ["vision", "skalierung", "zukunft"],
+    "priority": "medium",
+    "content": "Die langfristige Vision von Alera Solutions ist der Aufbau einer starken Community rund um persönliche Entwicklung, Selbstbild und Erfolg. Digitale Programme, Communities, Live Events und automatisierte Unterstützung durch KI-Agenten sollen kombiniert werden."
+  }
 ]
