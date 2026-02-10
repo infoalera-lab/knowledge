@@ -1,0 +1,23 @@
+[
+  {
+    "id": "brand_mission",
+    "title": "Mission",
+    "tags": ["brand", "mission", "identität"],
+    "priority": "high",
+    "content": "Alera Solutions hilft Menschen, ihr Selbstbild, ihre Identität und ihre inneren Standards zu verbessern, damit äußere Ergebnisse folgen. Der Ansatz ist wissenschaftlich, erfolgsorientiert und nicht esoterisch."
+  },
+  {
+    "id": "angebote",
+    "title": "Angebote",
+    "tags": ["angebot", "kurse", "community"],
+    "priority": "high",
+    "content": "Alera Solutions baut aktuell Programme, Kurse und Inhalte rund um Selbstbild, Identität und persönliche Entwicklung auf. Einstiegsmöglichkeiten gibt es über Inhalte, Community-Angebote und Early-Access-Programme."
+  },
+  {
+    "id": "tone",
+    "title": "Tonalität",
+    "tags": ["tone", "brand_voice"],
+    "priority": "medium",
+    "content": "Die Kommunikation ist ruhig, klar, respektvoll und menschlich. Keine Spiritualität, kein Hype, keine übertriebenen Versprechen."
+  }
+]
